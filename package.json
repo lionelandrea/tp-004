@@ -1,0 +1,24 @@
+{
+  "name": "tp-004",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lionelandrea/tp-004.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/lionelandrea/tp-004/issues"
+  },
+  "homepage": "https://github.com/lionelandrea/tp-004#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
